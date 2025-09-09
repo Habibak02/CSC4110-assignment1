@@ -1,3 +1,4 @@
+//Author: Habiba Khatun <hg1486@wayne.edu>
 // Simple C++ program to display "Hello World" 
 // Header file for input output functions 
 #include<iostream>  
